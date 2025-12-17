@@ -1,0 +1,13 @@
+C:\Users\DC\Desktop\fardeeeel\BloodBankManagementSystem\bin\Debug\BloodBankManagementSystem.exe.config
+C:\Users\DC\Desktop\fardeeeel\BloodBankManagementSystem\bin\Debug\BloodBankManagementSystem.exe
+C:\Users\DC\Desktop\fardeeeel\BloodBankManagementSystem\bin\Debug\BloodBankManagementSystem.pdb
+C:\Users\DC\Desktop\fardeeeel\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.csproj.AssemblyReference.cache
+C:\Users\DC\Desktop\fardeeeel\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\DC\Desktop\fardeeeel\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.exe
+C:\Users\DC\Desktop\fardeeeel\BloodBankManagementSystem\obj\Debug\BloodBankManagementSystem.pdb
+C:\Users\DC\Desktop\fardeeeel\BloodBankManagementSystem\bin\Debug\Resources\Images\blood_donation_banner_1765089804455.png
+C:\Users\DC\Desktop\fardeeeel\BloodBankManagementSystem\bin\Debug\Resources\Images\blood_drop_logo_1765089789352.png
+C:\Users\DC\Desktop\fardeeeel\BloodBankManagementSystem\bin\Debug\Resources\Images\blood_type_chart_1765089822630.png
+C:\Users\DC\Desktop\fardeeeel\BloodBankManagementSystem\bin\Debug\Resources\Images\donor_registration_icon_1765089837968.png
+C:\Users\DC\Desktop\fardeeeel\BloodBankManagementSystem\bin\Debug\Resources\Images\search_donor_icon_1765089852820.png
+C:\Users\DC\Desktop\fardeeeel\BloodBankManagementSystem\bin\Debug\Resources\Images\login_background_1765090834981.png
